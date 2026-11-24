@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1795442447920,
-  "updatedDate": "2026-11-23T14:00:47.920Z",
-  "count": 697,
-  "totalCount": 728,
+  "updatedAt": 1795530810917,
+  "updatedDate": "2026-11-24T14:33:30.917Z",
+  "count": 698,
+  "totalCount": 729,
   "removedCount": 31,
   "games": [
     {
@@ -7910,6 +7910,21 @@
       "developer": "Titan Forge Games",
       "removed": false,
       "addedDate": 1791457712876
+    },
+    {
+      "id": "9NV8BWGH15GN",
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "image": "https://store-images.s-microsoft.com/image/apps.26838.14403486953530579.8b4d5859-c0ba-42f4-a4b1-7157a546eaa8.89013b87-c493-4a18-9bd4-700b28776012",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1622811600000,
+      "description": "Sniper Ghost Warrior players have never taken down targets from such extreme distances before. Sniper Ghost Warrior Contracts 2 introduces fans to a dramatic single-player campaign where the stakes are at their highest, deep inside enemy territory.",
+      "developer": "CI Games",
+      "removed": false,
+      "addedDate": 1795530810899
     },
     {
       "id": "9PNRSC0J6DT8",
