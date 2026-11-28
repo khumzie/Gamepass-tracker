@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1795786119226,
-  "updatedDate": "2026-11-27T13:28:39.226Z",
-  "count": 698,
-  "totalCount": 729,
+  "updatedAt": 1795869749345,
+  "updatedDate": "2026-11-28T12:42:29.345Z",
+  "count": 699,
+  "totalCount": 730,
   "removedCount": 31,
   "games": [
     {
@@ -388,6 +388,21 @@
         "9N5JRWWGMS1R",
         "9P686C1GJ91L"
       ]
+    },
+    {
+      "id": "9NFZHXPSB473",
+      "title": "Arkheron (Game Preview)",
+      "image": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1795791600000,
+      "description": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
+      "developer": "Bonfire Studios",
+      "removed": false,
+      "addedDate": 1795869749325
     },
     {
       "id": "9NXQKPGMHH9G",
