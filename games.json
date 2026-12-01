@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1796050480024,
-  "updatedDate": "2026-11-30T14:54:40.024Z",
-  "count": 699,
-  "totalCount": 730,
-  "removedCount": 31,
+  "updatedAt": 1796163239095,
+  "updatedDate": "2026-12-01T22:13:59.095Z",
+  "count": 694,
+  "totalCount": 733,
+  "removedCount": 39,
   "games": [
     {
       "id": "9P8LR42PTRGJ",
@@ -228,25 +228,6 @@
       "developer": "Spicy Horse",
       "removed": false,
       "addedDate": 1791457712874
-    },
-    {
-      "id": "9MX7DMHK13SC",
-      "title": "Aliens: Dark Descent",
-      "image": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1687219200000,
-      "description": "Drop into the gripping journey of Aliens: Dark Descent, a squad-based, single-player action game in the iconic Alien franchise. Lead your soldiers in real-time to stop a new and terrifying kind of Xenomorph outbreak on Moon Lethe.",
-      "developer": "Tindalos Interactive",
-      "removed": false,
-      "addedDate": 1791457712874,
-      "aliasIds": [
-        "9MX7DMHK13SC",
-        "9N1M64W9XZQ7"
-      ]
     },
     {
       "id": "9NG07QJNK38J",
@@ -865,21 +846,6 @@
       "addedDate": 1791457712874
     },
     {
-      "id": "9NKFS43DLFFL",
-      "title": "Banishers: Ghosts of New Eden",
-      "image": "https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1707782400000,
-      "description": "Hunt ghosts as two memorable characters in a story driven Action-RPG where your decisions have dramatic consequences. Solve haunting cases and battle supernatural forces combining Antea’s spiritual powers and Red’s arsenal.",
-      "developer": "DON'T NOD",
-      "removed": false,
-      "addedDate": 1791457712874
-    },
-    {
       "id": "BVR64CDJ01FJ",
       "title": "Banjo Kazooie: N n B",
       "image": "https://store-images.s-microsoft.com/image/apps.65096.71100151761088573.88824642-fc7e-4e99-9b5b-32e26f7c27b9.4b7be015-afcd-42ca-9db2-364cd29734df",
@@ -1329,7 +1295,7 @@
     {
       "id": "9NQVHHW88XW9",
       "title": "Bluey's Happy Snaps",
-      "image": "https://store-images.s-microsoft.com/image/apps.35599.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.010ff7ff-e206-4830-ad42-9734bafe87c8",
+      "image": "https://store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
       "platforms": [
         "console",
         "pc"
@@ -2851,21 +2817,6 @@
       "addedDate": 1791457712874
     },
     {
-      "id": "9NFQ1XMXDLN6",
-      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-      "image": "https://store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1758236400000,
-      "description": "Throw a party with Gabby and the Gabby Cats. Explore magical worlds – enjoy fun activities, minigames and rewards playing solo or with a friend. ",
-      "developer": "Infinigon Games",
-      "removed": false,
-      "addedDate": 1791457712874
-    },
-    {
       "id": "9MSVVM5NS9L6",
       "title": "DREDGE",
       "image": "https://store-images.s-microsoft.com/image/apps.7521.13820556954312705.006dce88-d561-4c02-9195-4cc503fd0ad1.d81e1200-3429-43d4-8727-2c8429d6d5b9",
@@ -2898,14 +2849,14 @@
     {
       "id": "9PJ6FV3130QZ",
       "title": "Dune: Awakening",
-      "image": "https://store-images.s-microsoft.com/image/apps.58998.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.fcbce16e-22b4-4a1a-ae75-75fa207548b5",
+      "image": "https://store-images.s-microsoft.com/image/apps.61886.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.4d5cbac8-25cf-471b-9802-ecc35a98e5eb",
       "platforms": [
         "console",
         "pc"
       ],
       "ea": false,
       "release": 1790078400000,
-      "description": "Dune: Awakening is a single- and multiplayer Open World Survival game with immersive adventure and RPG gameplay. Explore, build, craft, and unravel a cinematic Dune story as you rise from survival to greatness on the most legendary planet in the universe. Just remember: the sandworm always comes. ",
+      "description": "Explore the most immersive Arrakis ever created in Dune: Awakening, an epic open-world survival adventure. Master the slow blade, outrun the sandworm, craft an ornithopter, build a home, and unravel a cinematic storyline with friends or in single-player.",
       "developer": "Funcom",
       "removed": false,
       "addedDate": 1791457712874
@@ -3335,7 +3286,7 @@
     {
       "id": "BS6WJ2L56B10",
       "title": "Fallout 76",
-      "image": "https://store-images.s-microsoft.com/image/apps.32675.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.8f726167-1f33-4d48-910a-2b00822b4ecc",
+      "image": "https://store-images.s-microsoft.com/image/apps.61680.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.0cf73e38-e9f5-443f-b114-6cf9e514e4fe",
       "platforms": [
         "console",
         "pc"
@@ -4133,21 +4084,6 @@
       "addedDate": 1791457712875
     },
     {
-      "id": "C20WW4W29FQ1",
-      "title": "Generation Zero®",
-      "image": "https://store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1553558400000,
-      "description": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op.\n",
-      "developer": "Systemic Reaction",
-      "removed": false,
-      "addedDate": 1791457712875
-    },
-    {
       "id": "9PHK9D8CLQCG",
       "title": "Genesis Noir",
       "image": "https://store-images.s-microsoft.com/image/apps.31715.14234812946294583.310a0a84-edb2-482c-a55c-b54922972168.2bb988fa-34da-45ef-a67b-c554bf566980",
@@ -4557,6 +4493,21 @@
       "developer": "PopCap Games",
       "removed": false,
       "addedDate": 1791457712875
+    },
+    {
+      "id": "9NMBDPRKK1XF",
+      "title": "Hela: of Mice & Magic",
+      "image": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1796119200000,
+      "description": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine.",
+      "developer": "Windup",
+      "removed": false,
+      "addedDate": 1796163239076
     },
     {
       "id": "9N9097G0XZMB",
@@ -5126,21 +5077,6 @@
       "release": 1789664400000,
       "description": "Gather your allies. Eliminate Angels. Transform into a Magical Girl. Slay god.\n\nKernel Hearts is a Multiplayer Co-Op Roguelike Action RPG about four magical girls and their attempt to save a world that's drowning in ashes.",
       "developer": "Ephemera Games",
-      "removed": false,
-      "addedDate": 1791457712875
-    },
-    {
-      "id": "9MXHL3TT792F",
-      "title": "KILL IT WITH FIRE! 2",
-      "image": "https://store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1764082800000,
-      "description": "Embark on an epic co-op spider-hunting crusade! It's time to KILL IT WITH FIRE!",
-      "developer": "Casey Donnellan Games LLC",
       "removed": false,
       "addedDate": 1791457712875
     },
@@ -6111,21 +6047,6 @@
       "developer": "Wrong Organ",
       "removed": false,
       "addedDate": 1793356967176
-    },
-    {
-      "id": "9P88K6NQW12H",
-      "title": "Moving Out 2",
-      "image": "https://store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1692054000000,
-      "description": "Moving Out is back and wackier than ever, and now with ONLINE PLAY! Return to Packmore and use your moving skills across brand new dimensions and some old favourites. Help rebuild Smooth Moves and become an all-star F.A.R.T. (Furniture Arrangement & Relocation Technician)!",
-      "developer": "SMG Studio & DEVM Games",
-      "removed": false,
-      "addedDate": 1791457712875
     },
     {
       "id": "9NDJLXD2X2DM",
@@ -7914,7 +7835,7 @@
     {
       "id": "9NV8W1KJSQLL",
       "title": "SMITE 2 (Game Preview)",
-      "image": "https://store-images.s-microsoft.com/image/apps.62277.14402893629943553.6e6c7d04-2186-4859-a2b8-45f1f1799a2e.8d2666eb-bd71-4d2b-be65-e0c1ace35c98",
+      "image": "https://store-images.s-microsoft.com/image/apps.966.14402893629943553.e9132a0c-f925-4165-99e5-45bb886763c2.742424a3-a953-4fda-90de-5989f30a3518",
       "platforms": [
         "console",
         "pc"
@@ -8102,21 +8023,6 @@
       "release": 1297209600000,
       "description": "From Tim Schafer’s Double Fine Productions, explore a vintage world inhabited by living Russian stacking dolls as you jump into more than 100 unique dolls and use their special abilities to solve a wide variety of puzzles & challenges. Play as Charlie Blackmore, the world’s tiniest Russian stacking doll,  and embark on an adventure to rescue Charlie’s family from the nefarious industrialist known only as the “Baron.”",
       "developer": "Double Fine",
-      "removed": false,
-      "addedDate": 1791457712876
-    },
-    {
-      "id": "9MT19Q3CRMQZ",
-      "title": "Star Trucker",
-      "image": "https://store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1725372000000,
-      "description": "Haul cargo, trade salvage and keep your space suit close as you search for fame and fortune among the stars in a game that puts an interstellar twist on the truck sim genre. ",
-      "developer": "Monster and Monster",
       "removed": false,
       "addedDate": 1791457712876
     },
@@ -9067,6 +8973,21 @@
       ]
     },
     {
+      "id": "9NR13RF1V2WV",
+      "title": "The Outlast Trials",
+      "image": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1709650800000,
+      "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
+      "developer": "Red Barrels",
+      "removed": false,
+      "addedDate": 1796163239077
+    },
+    {
       "id": "9N072VV7MFK7",
       "title": "The Planet Crafter",
       "image": "https://store-images.s-microsoft.com/image/apps.6037.13926241205782582.d41e8478-bfd5-4760-8d82-8f74d1584c38.1d690ce8-4d41-4e20-acc0-b66de6aa216e",
@@ -9501,21 +9422,6 @@
       "release": 1576843200000,
       "description": "Be the leader of wobblers from ancient lands, spooky places and fantasy worlds. Watch them fight in simulations made with the wobbliest physics system ever created, make your own wobblers in the unit creator and send your army off to fight your friends in multiplayer.",
       "developer": "Landfall and 24 Bit Games",
-      "removed": false,
-      "addedDate": 1791457712876
-    },
-    {
-      "id": "9NZG72SH3H4W",
-      "title": "Totally Reliable Delivery Service",
-      "image": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1585699200000,
-      "description": "Buckle up your back brace and fire up the delivery truck, it's time to deliver! Join up to three of your friends and haphazardly get the job done in an interactive sandbox world. Delivery attempted, that's a Totally Reliable Delivery Service guarantee!",
-      "developer": "We’re Five Games",
       "removed": false,
       "addedDate": 1791457712876
     },
@@ -10463,9 +10369,23 @@
       "addedDate": 1791457712876
     },
     {
+      "id": "9MWBFDRGH1SW",
+      "title": "World of Tanks Blitz",
+      "image": "https://store-images.s-microsoft.com/image/apps.50769.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.b6b7fed1-8cc0-44be-9521-f8c163917684",
+      "platforms": [
+        "pc"
+      ],
+      "ea": false,
+      "release": 1786015246499,
+      "description": "Tanks, not war: jump into a free-to-play MMO action shooter with over 400 tanks. Enjoy stunning graphics and intuitive touch controls. Engage in 7vs7 battles, strategize with your team to conquer diverse maps. Customize tanks, unlock upgrades, and dive into adrenaline-pumping action!",
+      "developer": "Wargaming Group Limited",
+      "removed": false,
+      "addedDate": 1796163239079
+    },
+    {
       "id": "C57L9GR0HHB7",
       "title": "World of Tanks Modern Armor",
-      "image": "https://store-images.s-microsoft.com/image/apps.56441.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.e30bf06c-1657-4b9c-8c20-f83420c09d4e",
+      "image": "https://store-images.s-microsoft.com/image/apps.19735.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.9a8ceeb2-ca49-478e-9a71-7328f22933a5",
       "platforms": [
         "console",
         "pc"
@@ -10480,7 +10400,7 @@
     {
       "id": "9N11JM7F5CXK",
       "title": "World of Tanks: HEAT",
-      "image": "https://store-images.s-microsoft.com/image/apps.28387.13914660851585642.a21c2c87-a21a-4263-9436-669b54cfa894.7bd00d59-6fb9-4b0a-b3d2-eed534f2e0c1",
+      "image": "https://store-images.s-microsoft.com/image/apps.1633.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.345778d3-efb1-4381-bed7-e88d3ce0df31",
       "platforms": [
         "console",
         "pc"
@@ -10501,7 +10421,7 @@
       ],
       "ea": false,
       "release": 1509732516100,
-      "description": "Build a Fleet—Rule the Sea!\n\nKey Features:\n• Over 800 historical ships recreated in breathtaking, true-to-life detail.\n• Five different ship types—submarines, destroyers, cruisers, battleships, and ai",
+      "description": "World of Warships is a free-to-play naval action game where you command over 800 historical warships in tactical team battles. Choose your ship type, master its strengths, and outplay rivals at sea. Build a fleet and rule the sea! ",
       "developer": "Wargaming Group Limited",
       "removed": false,
       "addedDate": 1791457712877
@@ -10588,7 +10508,7 @@
     {
       "id": "9N4X0WFZ2STM",
       "title": "Zenless Zone Zero",
-      "image": "https://store-images.s-microsoft.com/image/apps.62467.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.14b194b5-8632-4c40-bcf7-7082df3db95d",
+      "image": "https://store-images.s-microsoft.com/image/apps.23769.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.fb2839db-7448-4e09-9b0a-e71a2b055607",
       "platforms": [
         "console",
         "pc"
@@ -10712,6 +10632,42 @@
         "9N97RC576957"
       ],
       "removedDate": "2026-10-17T08:15:39.633Z"
+    },
+    {
+      "id": "9MX7DMHK13SC",
+      "title": "Aliens: Dark Descent",
+      "image": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1687219200000,
+      "description": "Drop into the gripping journey of Aliens: Dark Descent, a squad-based, single-player action game in the iconic Alien franchise. Lead your soldiers in real-time to stop a new and terrifying kind of Xenomorph outbreak on Moon Lethe.",
+      "developer": "Tindalos Interactive",
+      "removed": true,
+      "addedDate": 1791457712874,
+      "aliasIds": [
+        "9MX7DMHK13SC",
+        "9N1M64W9XZQ7"
+      ],
+      "removedDate": "2026-12-01T22:13:59.079Z"
+    },
+    {
+      "id": "9NKFS43DLFFL",
+      "title": "Banishers: Ghosts of New Eden",
+      "image": "https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1707782400000,
+      "description": "Hunt ghosts as two memorable characters in a story driven Action-RPG where your decisions have dramatic consequences. Solve haunting cases and battle supernatural forces combining Antea’s spiritual powers and Red’s arsenal.",
+      "developer": "DON'T NOD",
+      "removed": true,
+      "addedDate": 1791457712874,
+      "removedDate": "2026-12-01T22:13:59.079Z"
     },
     {
       "id": "9N21ZCV0JW6V",
@@ -10842,6 +10798,22 @@
       "removedDate": "2026-11-16T12:26:15.967Z"
     },
     {
+      "id": "9NFQ1XMXDLN6",
+      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
+      "image": "https://store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1758236400000,
+      "description": "Throw a party with Gabby and the Gabby Cats. Explore magical worlds – enjoy fun activities, minigames and rewards playing solo or with a friend. ",
+      "developer": "Infinigon Games",
+      "removed": true,
+      "addedDate": 1791457712874,
+      "removedDate": "2026-12-01T22:13:59.079Z"
+    },
+    {
       "id": "9MW581HCJPM6",
       "title": "Evil West",
       "image": "https://store-images.s-microsoft.com/image/apps.3216.14176554647910182.b03fa26e-38ab-4eae-a31e-457e38d3b885.98515c15-2cca-42ec-ad44-9b778e4722f4",
@@ -10925,6 +10897,22 @@
       "removedDate": "2026-11-01T11:01:12.273Z"
     },
     {
+      "id": "C20WW4W29FQ1",
+      "title": "Generation Zero®",
+      "image": "https://store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1553558400000,
+      "description": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op.\n",
+      "developer": "Systemic Reaction",
+      "removed": true,
+      "addedDate": 1791457712875,
+      "removedDate": "2026-12-01T22:13:59.079Z"
+    },
+    {
       "id": "9N36BLQF3FX6",
       "title": "Great God Grove",
       "image": "https://store-images.s-microsoft.com/image/apps.49217.13938047926882205.478db89a-539b-4b20-956d-db969f740012.51327afc-1102-47d8-8243-0a7e592ceb44",
@@ -10939,6 +10927,22 @@
       "removed": true,
       "addedDate": 1791457712875,
       "removedDate": "2026-11-16T12:26:15.967Z"
+    },
+    {
+      "id": "9MXHL3TT792F",
+      "title": "KILL IT WITH FIRE! 2",
+      "image": "https://store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1764082800000,
+      "description": "Embark on an epic co-op spider-hunting crusade! It's time to KILL IT WITH FIRE!",
+      "developer": "Casey Donnellan Games LLC",
+      "removed": true,
+      "addedDate": 1791457712875,
+      "removedDate": "2026-12-01T22:13:59.079Z"
     },
     {
       "id": "C3553MB4P5TT",
@@ -10987,6 +10991,22 @@
       "removed": true,
       "addedDate": 1791457712875,
       "removedDate": "2026-11-16T12:26:15.967Z"
+    },
+    {
+      "id": "9P88K6NQW12H",
+      "title": "Moving Out 2",
+      "image": "https://store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1692054000000,
+      "description": "Moving Out is back and wackier than ever, and now with ONLINE PLAY! Return to Packmore and use your moving skills across brand new dimensions and some old favourites. Help rebuild Smooth Moves and become an all-star F.A.R.T. (Furniture Arrangement & Relocation Technician)!",
+      "developer": "SMG Studio & DEVM Games",
+      "removed": true,
+      "addedDate": 1791457712875,
+      "removedDate": "2026-12-01T22:13:59.079Z"
     },
     {
       "id": "9NBNFBQ546DT",
@@ -11068,6 +11088,22 @@
       "removedDate": "2026-11-16T12:26:15.967Z"
     },
     {
+      "id": "9MT19Q3CRMQZ",
+      "title": "Star Trucker",
+      "image": "https://store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1725372000000,
+      "description": "Haul cargo, trade salvage and keep your space suit close as you search for fame and fortune among the stars in a game that puts an interstellar twist on the truck sim genre. ",
+      "developer": "Monster and Monster",
+      "removed": true,
+      "addedDate": 1791457712876,
+      "removedDate": "2026-12-01T22:13:59.079Z"
+    },
+    {
       "id": "9N4M72L6KGC8",
       "title": "Superball",
       "image": "https://store-images.s-microsoft.com/image/apps.62003.13984747577958597.78ebdbe9-45c0-4d00-bbd6-0a52d99831d1.f956513a-d205-45ad-9925-64a87122cae3",
@@ -11114,6 +11150,22 @@
       "removed": true,
       "addedDate": 1791457712876,
       "removedDate": "2026-11-16T12:26:15.967Z"
+    },
+    {
+      "id": "9NZG72SH3H4W",
+      "title": "Totally Reliable Delivery Service",
+      "image": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1585699200000,
+      "description": "Buckle up your back brace and fire up the delivery truck, it's time to deliver! Join up to three of your friends and haphazardly get the job done in an interactive sandbox world. Delivery attempted, that's a Totally Reliable Delivery Service guarantee!",
+      "developer": "We’re Five Games",
+      "removed": true,
+      "addedDate": 1791457712876,
+      "removedDate": "2026-12-01T22:13:59.079Z"
     },
     {
       "id": "9NWQ686JB33G",
