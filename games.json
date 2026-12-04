@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1796268396752,
-  "updatedDate": "2026-12-03T03:26:36.752Z",
-  "count": 694,
-  "totalCount": 733,
+  "updatedAt": 1796360290188,
+  "updatedDate": "2026-12-04T04:58:10.188Z",
+  "count": 697,
+  "totalCount": 736,
   "removedCount": 39,
   "games": [
     {
@@ -335,6 +335,21 @@
       "developer": "Oxide Games",
       "removed": false,
       "addedDate": 1791457712876
+    },
+    {
+      "id": "9NDF1F263RZ4",
+      "title": "ARC Raiders",
+      "image": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1761818400000,
+      "description": "ARC Raiders is a multiplayer extraction adventure, offering high-tension gameplay in an immersive world layered with mystery.",
+      "developer": "Embark Studios",
+      "removed": false,
+      "addedDate": 1796360290174
     },
     {
       "id": "9P33VJGVPHVP",
@@ -2847,6 +2862,20 @@
       "addedDate": 1791457712874
     },
     {
+      "id": "9NT0WK0QG9P2",
+      "title": "Dumpster Gang",
+      "image": "https://store-images.s-microsoft.com/image/apps.5621.14357479651072427.5ecc0a29-e6a6-459e-aa9a-0e850ffdaeee.0f7b54fb-8626-4ed3-8e7c-2dd9b1e8975e",
+      "platforms": [
+        "pc"
+      ],
+      "ea": false,
+      "release": 1796320800000,
+      "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars. ",
+      "developer": "Coyote House Games",
+      "removed": false,
+      "addedDate": 1796360290176
+    },
+    {
       "id": "9PJ6FV3130QZ",
       "title": "Dune: Awakening",
       "image": "https://store-images.s-microsoft.com/image/apps.61886.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.4d5cbac8-25cf-471b-9802-ecc35a98e5eb",
@@ -3900,6 +3929,21 @@
       "developer": "Bad Guitar Studio",
       "removed": false,
       "addedDate": 1791457712875
+    },
+    {
+      "id": "9NL8MF491NRZ",
+      "title": "FreeStyle Football 2",
+      "image": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 253370592000000,
+      "description": "FreeStyle Football 2 is an online multiplayer football game featuring 5v5 matches with unique character roles and skills.",
+      "developer": "WOORE",
+      "removed": false,
+      "addedDate": 1796360290174
     },
     {
       "id": "9N16RZ0S50V2",
