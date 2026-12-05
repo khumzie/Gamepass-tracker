@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1796360290188,
-  "updatedDate": "2026-12-04T04:58:10.188Z",
-  "count": 697,
-  "totalCount": 736,
+  "updatedAt": 1796475339439,
+  "updatedDate": "2026-12-05T12:55:39.439Z",
+  "count": 698,
+  "totalCount": 737,
   "removedCount": 39,
   "games": [
     {
@@ -48,6 +48,21 @@
       "developer": "DoubleBee, Mi'pu'mi Games",
       "removed": false,
       "addedDate": 1791457712874
+    },
+    {
+      "id": "9NB9DVK9HXVF",
+      "title": "A Game About Digging A Hole™ Together",
+      "image": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1796392800000,
+      "description": "A minimalist game about digging a hole at the beach, now with friends.",
+      "developer": "Mi'pu'mi Games",
+      "removed": false,
+      "addedDate": 1796475339419
     },
     {
       "id": "BWVBNCMF22ZK",
@@ -3943,7 +3958,12 @@
       "description": "FreeStyle Football 2 is an online multiplayer football game featuring 5v5 matches with unique character roles and skills.",
       "developer": "WOORE",
       "removed": false,
-      "addedDate": 1796360290174
+      "addedDate": 1796360290174,
+      "removedDate": "2026-12-05T12:55:39.423Z",
+      "aliasIds": [
+        "9NL8MF491NRZ",
+        "9N40V65R2R3R"
+      ]
     },
     {
       "id": "9N16RZ0S50V2",
