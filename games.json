@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1796654449456,
-  "updatedDate": "2026-12-07T14:40:49.456Z",
-  "count": 698,
-  "totalCount": 737,
+  "updatedAt": 1796742654200,
+  "updatedDate": "2026-12-08T15:10:54.200Z",
+  "count": 700,
+  "totalCount": 739,
   "removedCount": 39,
   "games": [
     {
@@ -276,7 +276,7 @@
     {
       "id": "9PK8PHLCQDF6",
       "title": "Aniimo",
-      "image": "https://store-images.s-microsoft.com/image/apps.24411.14271146495264987.389490b9-697a-4878-87fc-ab69dd3499a6.7f065786-fc9f-4285-a789-0813a431232e",
+      "image": "https://store-images.s-microsoft.com/image/apps.20974.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.850698e7-ed97-4da1-86a5-973a551c06c9",
       "platforms": [
         "console",
         "pc"
@@ -7577,7 +7577,7 @@
     {
       "id": "9P402RWR63H4",
       "title": "RuneScape: Dragonwilds",
-      "image": "https://store-images.s-microsoft.com/image/apps.19279.14598963835318421.d3340a04-fc78-4b06-9abb-2849494504b3.db648883-647c-4b89-9427-69507858a55f",
+      "image": "https://store-images.s-microsoft.com/image/apps.63391.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.b482e0e3-958a-49ae-a7c5-8996111c329c",
       "platforms": [
         "console",
         "pc"
@@ -8955,6 +8955,21 @@
       "addedDate": 1791457712876
     },
     {
+      "id": "9NH5JM5SM6Z9",
+      "title": "The Grinch 2: Saving Christmas",
+      "image": "https://store-images.s-microsoft.com/image/apps.22253.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.05cc4db7-12fc-4bf7-989e-af73ad330b91",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1789686000000,
+      "description": "Play as the Grinch, collect ornaments, master gadgets, and tackle festive challenges to decorate the ultimate Christmas tree for the Whos. ",
+      "developer": "Casual Brothers",
+      "removed": false,
+      "addedDate": 1796742654188
+    },
+    {
       "id": "9P008L2LS87F",
       "title": "The Gunk",
       "image": "https://store-images.s-microsoft.com/image/apps.24811.14466083566107896.f1b98327-0240-4097-b759-cc5bd89ee66e.7f76a634-3f78-48bd-b338-146a5dc86c44",
@@ -9065,6 +9080,21 @@
       "developer": "Miju Games",
       "removed": false,
       "addedDate": 1791457712876
+    },
+    {
+      "id": "9MVJTC8JZ348",
+      "title": "The Precinct",
+      "image": "https://store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1747126800000,
+      "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game.",
+      "developer": "Fallen Tree Games",
+      "removed": false,
+      "addedDate": 1796742654188
     },
     {
       "id": "9P7M1VCXKQVD",
