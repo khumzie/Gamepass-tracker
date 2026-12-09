@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1796742654200,
-  "updatedDate": "2026-12-08T15:10:54.200Z",
-  "count": 700,
-  "totalCount": 739,
+  "updatedAt": 1796837890080,
+  "updatedDate": "2026-12-09T17:38:10.080Z",
+  "count": 701,
+  "totalCount": 740,
   "removedCount": 39,
   "games": [
     {
@@ -6585,7 +6585,7 @@
     {
       "id": "C1C4DZJPBC2V",
       "title": "Overwatch®",
-      "image": "https://store-images.s-microsoft.com/image/apps.1998.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.4d665574-275b-45ec-9674-3485cf253a8c",
+      "image": "https://store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
       "platforms": [
         "console",
         "pc"
@@ -6600,7 +6600,7 @@
     {
       "id": "9P36DQX6W9CS",
       "title": "Overwatch® PC",
-      "image": "https://store-images.s-microsoft.com/image/apps.1998.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.4d665574-275b-45ec-9674-3485cf253a8c",
+      "image": "https://store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
       "platforms": [
         "pc"
       ],
@@ -8470,7 +8470,7 @@
       "ea": false,
       "release": 1759928400000,
       "description": "Run your supermarket! Stock shelves, set prices, take payments, hire staff, expand, handle shoplifters, design layout, deliver orders. Buy goods locally or online and bring them to customers yourself.",
-      "developer": "Nokta Games",
+      "developer": "Nokta Games, NAISU",
       "removed": false,
       "addedDate": 1791457712876
     },
@@ -9298,6 +9298,20 @@
       ]
     },
     {
+      "id": "9P3K1NZWSGFS",
+      "title": "There are No Ghosts at the Grand (Game Preview)",
+      "image": "https://store-images.s-microsoft.com/image/apps.18347.14537078577457345.0fcf6a73-a662-4389-b78d-b9ae8f713f76.3b3d7be1-0ca7-43c9-a618-a13a10502071",
+      "platforms": [
+        "pc"
+      ],
+      "ea": false,
+      "release": 253370592000000,
+      "description": "Inherit a crumbling English hotel and restore it by day - while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
+      "developer": "Friday Sundae",
+      "removed": false,
+      "addedDate": 1796837890068
+    },
+    {
       "id": "9NWWL1CBWFCG",
       "title": "Thronefall",
       "image": "https://store-images.s-microsoft.com/image/apps.6680.14441309410256211.99377474-23f3-49c1-b8b5-99ac2efbc206.679c84e1-8453-4a86-a0d9-73938d5be9ad",
@@ -10080,7 +10094,7 @@
         "pc"
       ],
       "ea": false,
-      "release": 1725840000000,
+      "release": 1725836400000,
       "description": "Embody the superhuman skill and brutality of a Space Marine and defend the Imperium in spectacular third-person action in solo or multiplayer modes.",
       "developer": "Saber Interactive",
       "removed": false,
