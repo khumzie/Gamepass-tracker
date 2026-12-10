@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1796837890080,
-  "updatedDate": "2026-12-09T17:38:10.080Z",
-  "count": 701,
-  "totalCount": 740,
+  "updatedAt": 1796930037062,
+  "updatedDate": "2026-12-10T19:13:57.062Z",
+  "count": 705,
+  "totalCount": 744,
   "removedCount": 39,
   "games": [
     {
@@ -354,7 +354,7 @@
     {
       "id": "9NDF1F263RZ4",
       "title": "ARC Raiders",
-      "image": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+      "image": "https://store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
       "platforms": [
         "console",
         "pc"
@@ -1176,6 +1176,51 @@
       "addedDate": 1792224939633
     },
     {
+      "id": "BP8T903FZL2X",
+      "title": "BioShock 2: Legacy Edition",
+      "image": "https://store-images.s-microsoft.com/image/apps.6142.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.e413d8b5-c95c-4c3a-9272-c59b61e788be",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1473984000000,
+      "description": "Return to a changed Rapture and face even deeper terrors in this sequel to the FPS classic.\n",
+      "developer": "2K Boston, 2K Australia, Blind Squirrel",
+      "removed": false,
+      "addedDate": 1796930037049
+    },
+    {
+      "id": "BTC8BR7V276X",
+      "title": "BioShock Infinite: Legacy Edition",
+      "image": "https://store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1473984000000,
+      "description": "Bear witness to the beauty and horror that holds the flying city of Columbia afloat in this thrilling first-person shooter, where your desperate rescue mission will reshape reality.",
+      "developer": "Blind Squirrel Games",
+      "removed": false,
+      "addedDate": 1796930037049
+    },
+    {
+      "id": "BNCBCS5RJWH7",
+      "title": "BioShock: Legacy Edition",
+      "image": "https://store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1473984000000,
+      "description": "Survive the undersea city of Rapture and confront the true costs of human ambition in this visionary first-person shooter.",
+      "developer": "Blind Squirrel Games",
+      "removed": false,
+      "addedDate": 1796930037049
+    },
+    {
       "id": "9NTXGKBW2HSM",
       "title": "Black Jacket",
       "image": "https://store-images.s-microsoft.com/image/apps.58955.14405259644338008.f21b8d19-b15c-4c53-8317-578bc22237ab.bc677eca-50dd-4529-99bd-9e2ceaee798a",
@@ -1355,7 +1400,7 @@
     {
       "id": "C3B1V55CDL0C",
       "title": "Brawlhalla",
-      "image": "https://store-images.s-microsoft.com/image/apps.40855.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.3dd74b10-70e4-419f-a91f-4c72fb9dd2af",
+      "image": "https://store-images.s-microsoft.com/image/apps.44479.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.9bf68a73-e86c-4f88-88f7-412730dfa372",
       "platforms": [
         "console",
         "pc"
@@ -7646,6 +7691,21 @@
       "developer": "Lantto Games",
       "removed": false,
       "addedDate": 1791457712877
+    },
+    {
+      "id": "9NJ383M4K6ZL",
+      "title": "Schedule I (Game Preview)",
+      "image": "https://store-images.s-microsoft.com/image/apps.64823.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.acb89106-dfb4-485e-844b-bf5c8ad4692f",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1796860800000,
+      "description": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point. Expand your empire with properties, businesses, employees and more.",
+      "developer": "TVGS",
+      "removed": false,
+      "addedDate": 1796930037050
     },
     {
       "id": "9NK039GWVTVC",
