@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1797279917597,
-  "updatedDate": "2026-12-14T20:25:17.597Z",
-  "count": 705,
-  "totalCount": 744,
+  "updatedAt": 1797379227960,
+  "updatedDate": "2026-12-16T00:00:27.960Z",
+  "count": 706,
+  "totalCount": 745,
   "removedCount": 39,
   "games": [
     {
@@ -2728,6 +2728,21 @@
       "addedDate": 1792660184342
     },
     {
+      "id": "9MWQ4NQ5WX37",
+      "title": "Doki Doki Literature Club Plus!",
+      "image": "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1625068800000,
+      "description": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
+      "developer": "Team Salvato",
+      "removed": false,
+      "addedDate": 1797379227948
+    },
+    {
       "id": "9P8XKV2D5DZ5",
       "title": "Dome Keeper",
       "image": "https://store-images.s-microsoft.com/image/apps.45044.14079008461384212.b22d67d3-497d-402a-afdb-593cf2c91f54.fc1d1213-7c39-4e9b-bc6d-9e8e29606591",
@@ -3153,7 +3168,7 @@
     {
       "id": "9NHKL695M9F2",
       "title": "Enlisted",
-      "image": "https://store-images.s-microsoft.com/image/apps.61345.13628462776883363.b5671ab7-c80f-40e6-93ba-83e5efc0e1a5.29102d0c-f57a-415d-ab4d-98abb74ad700",
+      "image": "https://store-images.s-microsoft.com/image/apps.18393.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.ae04340c-0442-43e4-a0d3-3dd561e0203a",
       "platforms": [
         "console",
         "pc"
@@ -4532,7 +4547,7 @@
       ],
       "ea": false,
       "release": 1785250800000,
-      "description": "EXPERIENCE WHERE THE LEGEND BEGINS\nHalo: Campaign Evolved is a faithful yet modernized remake of Halo: Combat Evolved’s campaign. Experience the original story rebuilt with high-definition visuals, up",
+      "description": "Experience where the legend begins. Battle through Halo’s iconic campaign, then squad up with friends for classic PvE survival in Firefight.",
       "developer": "Halo Studios",
       "removed": false,
       "addedDate": 1791457712875
@@ -4890,7 +4905,7 @@
     {
       "id": "BSMZH25V6V46",
       "title": "Human Fall Flat",
-      "image": "https://store-images.s-microsoft.com/image/apps.2822.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.1998db0c-f1a8-4bf7-852a-3b7f9af9c076",
+      "image": "https://store-images.s-microsoft.com/image/apps.23779.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.c169b125-5226-4258-b048-aa35f27e4f37",
       "platforms": [
         "console",
         "pc"
