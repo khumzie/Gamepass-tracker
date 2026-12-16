@@ -1,9 +1,9 @@
 {
-  "updatedAt": 1797379227960,
-  "updatedDate": "2026-12-16T00:00:27.960Z",
-  "count": 706,
+  "updatedAt": 1797433462817,
+  "updatedDate": "2026-12-16T15:04:22.817Z",
+  "count": 699,
   "totalCount": 745,
-  "removedCount": 39,
+  "removedCount": 46,
   "games": [
     {
       "id": "9P8LR42PTRGJ",
@@ -33,21 +33,6 @@
       "developer": "Sad Socket",
       "removed": false,
       "addedDate": 1791457712876
-    },
-    {
-      "id": "9NGLST31DG26",
-      "title": "A Game About Digging A Hole™",
-      "image": "https://store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1765288800000,
-      "description": "The original now on console!",
-      "developer": "DoubleBee, Mi'pu'mi Games",
-      "removed": false,
-      "addedDate": 1791457712874
     },
     {
       "id": "9NB9DVK9HXVF",
@@ -1870,21 +1855,6 @@
       "developer": "Iceflake Studios, Colossal Order",
       "removed": false,
       "addedDate": 1791457712876
-    },
-    {
-      "id": "9NKHKBQJSSC3",
-      "title": "Clone Drone in the Danger Zone",
-      "image": "https://store-images.s-microsoft.com/image/apps.50897.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.87a46f2d-1c87-4b5c-a3e4-bc1381d4c581",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1699401600000,
-      "description": "Clone Drone in the Danger Zone is a robot voxel slice-em-up where any part of your body can be sliced off. With your mind downloaded into a robot gladiator, you must survive the sinister trials of the arena.",
-      "developer": "Doborog Games",
-      "removed": false,
-      "addedDate": 1791457712874
     },
     {
       "id": "9P8V7HR160B4",
@@ -3901,21 +3871,6 @@
       "addedDate": 1791457712876
     },
     {
-      "id": "9NVC9KWJVLT0",
-      "title": "For The King II",
-      "image": "https://store-images.s-microsoft.com/image/apps.12766.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.6302e8ec-135f-48a5-aafc-d560fdf76e40",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1734026400000,
-      "description": "Battle against Fahrul's tyrannical Queen alone or as a party of four players in the sequel to For The King, the massively popular turn-based roguelite tabletop RPG. Will you unravel the once beloved Queen's terrible secret?",
-      "developer": "IronOak Games Inc.",
-      "removed": false,
-      "addedDate": 1791457712875
-    },
-    {
       "id": "9NFB47H2SDRX",
       "title": "Forever Ago",
       "image": "https://store-images.s-microsoft.com/image/apps.32369.13602461240998233.6f87298c-1315-45ca-95cb-f70de3689fc6.f3660ec0-09b3-43fa-ae60-bb898e75b5ee",
@@ -5452,21 +5407,6 @@
       "addedDate": 1791457712875
     },
     {
-      "id": "9N3F1LW9HC6C",
-      "title": "Lost Records: Bloom & Rage",
-      "image": "https://store-images.s-microsoft.com/image/apps.58711.13933652051346116.c13bbe67-324e-411f-a97e-18de58664521.bbd6062f-adc1-4376-9789-e41b4d4c2706",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1739869200000,
-      "description": "Embark on a new narrative journey by the creators of Life is Strange. Film your summer of 1995 and create memories of a lifetime with your new friends. 27 years later, confront the dark secrets that made you all promise to never speak again after that fateful summer.",
-      "developer": "DON'T NOD",
-      "removed": false,
-      "addedDate": 1791457712875
-    },
-    {
       "id": "9PLBH9J0XGR8",
       "title": "Luna Abyss",
       "image": "https://store-images.s-microsoft.com/image/apps.179.14316223285043893.d7cf4143-4c42-4a15-aa79-8500ca19ac53.0248caaa-2e86-4e57-ba0a-006efa0da885",
@@ -6053,34 +5993,6 @@
         "9MTP0GJ0Q3MG",
         "9P0RGJND5SR0"
       ]
-    },
-    {
-      "id": "9MZNS9NZ97PF",
-      "title": "Monster Sanctuary",
-      "image": "https://store-images.s-microsoft.com/image/apps.65158.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.87603f47-f669-4450-a112-f56e16f4f454",
-      "platforms": [
-        "console"
-      ],
-      "ea": false,
-      "release": 1607385600000,
-      "description": "Monster taming meets metroidvania. Collect, train and battle monsters in a lovely side-view pixel world.\r\n\r\nChoose your spectral familiar and follow in your ancestors’ footsteps to become a Monster keeper and save the Monster Sanctuary.",
-      "developer": "Moi Rai Games",
-      "removed": false,
-      "addedDate": 1791457712875
-    },
-    {
-      "id": "9PBWWQGXVMKC",
-      "title": "Monster Sanctuary (Windows Version)",
-      "image": "https://store-images.s-microsoft.com/image/apps.65158.14110383629447010.17706117-8769-46af-985e-db557adb3449.75b88921-5c48-4760-8f95-23699fcca15c",
-      "platforms": [
-        "pc"
-      ],
-      "ea": false,
-      "release": 1607385600000,
-      "description": "Master the Monster Sanctuary!\r\n\r\nDelve deep into the Metroidvania inspired world of Monster Sanctuary, explore the expansive lands and call upon your monsters to lend their aid in and out of combat! Use their unique skills to fly, ride and brute force your way through environmental puzzles and precise platforming! The world is yours to traverse as you see fit, are you ready to take on the Sanctuary?",
-      "developer": "Moi Rai Games",
-      "removed": false,
-      "addedDate": 1791457712876
     },
     {
       "id": "9NJC29JG70LM",
@@ -6674,7 +6586,7 @@
     {
       "id": "9NKV34XDW014",
       "title": "Palworld",
-      "image": "https://store-images.s-microsoft.com/image/apps.49778.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.9102215b-349a-4f6d-b9a3-2c14908481f1",
+      "image": "https://store-images.s-microsoft.com/image/apps.58763.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.b3518f3c-e903-482c-9b18-7bee604b1b02",
       "platforms": [
         "console",
         "pc"
@@ -8550,21 +8462,6 @@
       "addedDate": 1791457712876
     },
     {
-      "id": "9NBLHDB0WLHZ",
-      "title": "Symphonia 𝄞",
-      "image": "https://store-images.s-microsoft.com/image/apps.1651.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.d9b56173-9197-4b3b-8202-8d7da7528278",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "ea": false,
-      "release": 1733414400000,
-      "description": "Awaken an expansive musical realm in this non-violent and poetic platformer. In Symphonia, you'll use the power of your violin coupled with your platforming skills to gather an orchestra to bring the musical machinery of the world back to life. ",
-      "developer": "Sunny Peak",
-      "removed": false,
-      "addedDate": 1791457712876
-    },
-    {
       "id": "9NNNMBXFFG4W",
       "title": "Tales of Kenzera™: ZAU",
       "image": "https://store-images.s-microsoft.com/image/apps.49238.13739435340883540.5769dd81-ea40-4ffd-9253-32bb306955bf.27334fd9-ff86-41f0-8b5c-e238c02bc752",
@@ -10076,7 +9973,7 @@
     {
       "id": "BX1DTCBD1HXJ",
       "title": "War Thunder",
-      "image": "https://store-images.s-microsoft.com/image/apps.31569.63381296256995371.63fd92c7-ca2f-4730-a89d-ce2b9c6e5a2b.74335df6-275b-4eab-9f85-3553275f2c77",
+      "image": "https://store-images.s-microsoft.com/image/apps.30649.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.4a3c1316-a5a3-4604-b6ff-8213da06ca42",
       "platforms": [
         "console",
         "pc"
@@ -10797,6 +10694,22 @@
       "removedDate": "2026-11-16T12:26:15.967Z"
     },
     {
+      "id": "9NGLST31DG26",
+      "title": "A Game About Digging A Hole™",
+      "image": "https://store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1765288800000,
+      "description": "The original now on console!",
+      "developer": "DoubleBee, Mi'pu'mi Games",
+      "removed": true,
+      "addedDate": 1791457712874,
+      "removedDate": "2026-12-16T15:04:22.806Z"
+    },
+    {
       "id": "9ND0JVB184XL",
       "title": "A Plague Tale: Requiem",
       "image": "https://store-images.s-microsoft.com/image/apps.4956.13537574391772742.e387dd56-e35c-40fb-bc0c-c0c1decef3a1.f27cfe2b-b8b2-47f3-a92e-0eebe096efa2",
@@ -10883,6 +10796,22 @@
       "removed": true,
       "addedDate": 1791457712874,
       "removedDate": "2026-10-17T08:15:39.634Z"
+    },
+    {
+      "id": "9NKHKBQJSSC3",
+      "title": "Clone Drone in the Danger Zone",
+      "image": "https://store-images.s-microsoft.com/image/apps.50897.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.87a46f2d-1c87-4b5c-a3e4-bc1381d4c581",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1699401600000,
+      "description": "Clone Drone in the Danger Zone is a robot voxel slice-em-up where any part of your body can be sliced off. With your mind downloaded into a robot gladiator, you must survive the sinister trials of the arena.",
+      "developer": "Doborog Games",
+      "removed": true,
+      "addedDate": 1791457712874,
+      "removedDate": "2026-12-16T15:04:22.807Z"
     },
     {
       "id": "9NGZ1M3N98P2",
@@ -11064,6 +10993,22 @@
       "removedDate": "2026-11-11T11:40:58.879Z"
     },
     {
+      "id": "9NVC9KWJVLT0",
+      "title": "For The King II",
+      "image": "https://store-images.s-microsoft.com/image/apps.12766.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.6302e8ec-135f-48a5-aafc-d560fdf76e40",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1734026400000,
+      "description": "Battle against Fahrul's tyrannical Queen alone or as a party of four players in the sequel to For The King, the massively popular turn-based roguelite tabletop RPG. Will you unravel the once beloved Queen's terrible secret?",
+      "developer": "IronOak Games Inc.",
+      "removed": true,
+      "addedDate": 1791457712875,
+      "removedDate": "2026-12-16T15:04:22.807Z"
+    },
+    {
       "id": "9P3ZRGNQVC7D",
       "title": "Full Throttle Remastered",
       "image": "https://store-images.s-microsoft.com/image/apps.39265.14598891268352765.09cb1dd7-f055-4038-983d-2721763eedbe.0e1db341-dc19-4da2-8a23-cc7a3476ee6b",
@@ -11158,6 +11103,52 @@
       "removed": true,
       "addedDate": 1791457712875,
       "removedDate": "2026-11-01T11:01:12.273Z"
+    },
+    {
+      "id": "9N3F1LW9HC6C",
+      "title": "Lost Records: Bloom & Rage",
+      "image": "https://store-images.s-microsoft.com/image/apps.58711.13933652051346116.c13bbe67-324e-411f-a97e-18de58664521.bbd6062f-adc1-4376-9789-e41b4d4c2706",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1739869200000,
+      "description": "Embark on a new narrative journey by the creators of Life is Strange. Film your summer of 1995 and create memories of a lifetime with your new friends. 27 years later, confront the dark secrets that made you all promise to never speak again after that fateful summer.",
+      "developer": "DON'T NOD",
+      "removed": true,
+      "addedDate": 1791457712875,
+      "removedDate": "2026-12-16T15:04:22.807Z"
+    },
+    {
+      "id": "9MZNS9NZ97PF",
+      "title": "Monster Sanctuary",
+      "image": "https://store-images.s-microsoft.com/image/apps.65158.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.87603f47-f669-4450-a112-f56e16f4f454",
+      "platforms": [
+        "console"
+      ],
+      "ea": false,
+      "release": 1607385600000,
+      "description": "Monster taming meets metroidvania. Collect, train and battle monsters in a lovely side-view pixel world.\r\n\r\nChoose your spectral familiar and follow in your ancestors’ footsteps to become a Monster keeper and save the Monster Sanctuary.",
+      "developer": "Moi Rai Games",
+      "removed": true,
+      "addedDate": 1791457712875,
+      "removedDate": "2026-12-16T15:04:22.807Z"
+    },
+    {
+      "id": "9PBWWQGXVMKC",
+      "title": "Monster Sanctuary (Windows Version)",
+      "image": "https://store-images.s-microsoft.com/image/apps.65158.14110383629447010.17706117-8769-46af-985e-db557adb3449.75b88921-5c48-4760-8f95-23699fcca15c",
+      "platforms": [
+        "pc"
+      ],
+      "ea": false,
+      "release": 1607385600000,
+      "description": "Master the Monster Sanctuary!\r\n\r\nDelve deep into the Metroidvania inspired world of Monster Sanctuary, explore the expansive lands and call upon your monsters to lend their aid in and out of combat! Use their unique skills to fly, ride and brute force your way through environmental puzzles and precise platforming! The world is yours to traverse as you see fit, are you ready to take on the Sanctuary?",
+      "developer": "Moi Rai Games",
+      "removed": true,
+      "addedDate": 1791457712876,
+      "removedDate": "2026-12-16T15:04:22.807Z"
     },
     {
       "id": "9P8XJRLCLH2P",
@@ -11301,6 +11292,22 @@
       "removed": true,
       "addedDate": 1791457712876,
       "removedDate": "2026-10-17T08:15:39.634Z"
+    },
+    {
+      "id": "9NBLHDB0WLHZ",
+      "title": "Symphonia 𝄞",
+      "image": "https://store-images.s-microsoft.com/image/apps.1651.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.d9b56173-9197-4b3b-8202-8d7da7528278",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1733414400000,
+      "description": "Awaken an expansive musical realm in this non-violent and poetic platformer. In Symphonia, you'll use the power of your violin coupled with your platforming skills to gather an orchestra to bring the musical machinery of the world back to life. ",
+      "developer": "Sunny Peak",
+      "removed": true,
+      "addedDate": 1791457712876,
+      "removedDate": "2026-12-16T15:04:22.807Z"
     },
     {
       "id": "9PG0PMB5Q0GT",
