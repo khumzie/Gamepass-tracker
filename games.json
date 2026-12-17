@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1797433462817,
-  "updatedDate": "2026-12-16T15:04:22.817Z",
-  "count": 699,
-  "totalCount": 745,
+  "updatedAt": 1797504345492,
+  "updatedDate": "2026-12-17T10:45:45.492Z",
+  "count": 706,
+  "totalCount": 752,
   "removedCount": 46,
   "games": [
     {
@@ -2806,6 +2806,44 @@
       ]
     },
     {
+      "id": "9P66MC9GR6F0",
+      "title": "DOOM Eternal: The Ancient Gods - Part One",
+      "image": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1603195200000,
+      "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal.\r\n\r\nYour war is not over… slaying the Khan Maykr left an imbalance of power  that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions. With the aid of an old ally, battle your way back to Urdak and decide the fate of the cosmos. Your mission is now your own.",
+      "developer": "id Software",
+      "removed": false,
+      "addedDate": 1797504345473,
+      "aliasIds": [
+        "9P66MC9GR6F0",
+        "9PLHDCMXH1TL"
+      ]
+    },
+    {
+      "id": "9NJL0P4CT2NZ",
+      "title": "DOOM Eternal: The Ancient Gods - Part Two",
+      "image": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1616068800000,
+      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.  ",
+      "developer": "id Software",
+      "removed": false,
+      "addedDate": 1797504345473,
+      "aliasIds": [
+        "9NJL0P4CT2NZ",
+        "9N9LXX68LKWF"
+      ]
+    },
+    {
       "id": "9PH9X0760B0T",
       "title": "DOOM: The Dark Ages",
       "image": "https://store-images.s-microsoft.com/image/apps.47432.14239344665439398.f72b7e9e-0a95-4e76-b1e3-8989c4d70e2e.c8545c7d-a8d3-4853-b09f-25a680a145ad",
@@ -3888,7 +3926,7 @@
     {
       "id": "BT5P2X999VH2",
       "title": "Fortnite",
-      "image": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
+      "image": "https://store-images.s-microsoft.com/image/apps.64230.70702278257994163.d090ab68-ae28-4297-8757-a73a0626a1c2.492e58e0-d00f-4db8-9172-edd7823b5742",
       "platforms": [
         "console",
         "pc"
@@ -6955,6 +6993,25 @@
       ]
     },
     {
+      "id": "BZMZ7NTDW331",
+      "title": "Prey®: Mooncrash (Add-On)",
+      "image": "https://store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1528675200000,
+      "description": "Fight overwhelming odds to escape a secret TranStar moon base where the enemies you encounter, the hazards you face, the goals you complete, and the loot you collect are different each time you play. With changing environments as dangerous as they are dynamic, the Mooncrash campaign for Prey will offer a fun, infinitely replayable challenge to test even the most skilled players.",
+      "developer": "Arkane Studios",
+      "removed": false,
+      "addedDate": 1797504345475,
+      "aliasIds": [
+        "BZMZ7NTDW331",
+        "9MSVGC96BBHP"
+      ]
+    },
+    {
       "id": "9P4LSLG7B8CT",
       "title": "Prince of Persia The Lost Crown",
       "image": "https://store-images.s-microsoft.com/image/apps.30864.14591039489735684.88f11d51-d109-4301-a716-65d25343b737.87ebfb11-f8fe-49bd-8049-bc0397dc93da",
@@ -8878,6 +8935,20 @@
       ]
     },
     {
+      "id": "C1C88LBLFLPM",
+      "title": "The Evil Within Season Pass",
+      "image": "https://store-images.s-microsoft.com/image/apps.44240.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.a6f7194b-2e6e-43b4-b8bc-4340faaa93e8",
+      "platforms": [
+        "console"
+      ],
+      "ea": false,
+      "release": 1412121600000,
+      "description": "Buy The Evil Within Season Pass and get three new upcoming content packs at a discounted rate over individual purchases. If you purchase The Evil Within Season Pass, all future content that is part of this pass will be accessible in-game once it is available. The Evil Within game required; sold separately. All Season Pass content will be available by May 2015. Xbox Live free membership required.",
+      "developer": "Tango Gameworks",
+      "removed": false,
+      "addedDate": 1797504345475
+    },
+    {
       "id": "C40860J5R2MP",
       "title": "The Evil Within® 2",
       "image": "https://store-images.s-microsoft.com/image/apps.39348.66902085872217864.df676289-5ef8-4c7c-8533-965928392024.f6416b31-6307-4580-b835-d86d695f532d",
@@ -9101,6 +9172,20 @@
       "developer": "Save Sloth Studios",
       "removed": false,
       "addedDate": 1791457712876
+    },
+    {
+      "id": "BSP93M3CQ01C",
+      "title": "The Scorchers",
+      "image": "https://store-images.s-microsoft.com/image/apps.47797.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.f9de0452-9b3f-4df6-838a-d663fbb976bc",
+      "platforms": [
+        "console"
+      ],
+      "ea": false,
+      "release": 1355788800000,
+      "description": "The Scorchers aim to eliminate all life though a sadistic plot to destroy the Wasteland. What they didn’t count on… a hero who fears nothing.",
+      "developer": "id Software",
+      "removed": false,
+      "addedDate": 1797504345475
     },
     {
       "id": "9PNRLJNDPP4G",
@@ -10125,7 +10210,7 @@
         "pc"
       ],
       "ea": false,
-      "release": 1598572800000,
+      "release": 1598569200000,
       "description": "The Patriarch of Colorado has promised help the Desert Rangers if you can rescue his land from his three bloodthirsty children. In this post-apocalyptic RPG you must travel north to build a new base, equip a vehicle, train recruits, explore Colorado's hostile frozen wastes, and deal with the locals—but remember, every choice has a consequence.",
       "developer": "inXile entertainment, Inc.",
       "removed": false,
@@ -10149,6 +10234,20 @@
       "developer": "inXile entertainment",
       "removed": false,
       "addedDate": 1791457712876
+    },
+    {
+      "id": "BXPMMFDPQF0G",
+      "title": "Wasteland Sewer Missions",
+      "image": "https://store-images.s-microsoft.com/image/apps.47797.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.5fb5948e-59e5-401e-a817-8913f9bf9b71",
+      "platforms": [
+        "console"
+      ],
+      "ea": false,
+      "release": 1361232000000,
+      "description": "Download Wasteland Sewer Missions and explore a dangerous side of the Wasteland most don't dare enter. This RAGE Add-on content is included in all new copies of the game sold at retail. If you have purchased a new retail copy of RAGE, please do not purchase this content as you will be charged again.",
+      "developer": "id Software",
+      "removed": false,
+      "addedDate": 1797504345476
     },
     {
       "id": "C1WRX8ZD77M9",
@@ -10432,6 +10531,25 @@
       "aliasIds": [
         "C421ZX7RCG0W",
         "9PHFTS44F99K"
+      ]
+    },
+    {
+      "id": "BRTZ2V76K66M",
+      "title": "Wolfenstein® II: The Freedom Chronicles Season Pass",
+      "image": "https://store-images.s-microsoft.com/image/apps.26785.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.b368f569-62cd-420e-a905-e94a38a9d77e",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1509062400000,
+      "description": "Your mission to liberate America from the Nazis has only just begun. Play as new larger-than-life American heroes Joseph Stallion, Jessica Valiant, and Gerald Wilkins! Visit never-before-seen American locations corrupted by the Nazis! Use your guns and abilities to kill every Nazi in your path! Only you can overcome the Nazi threat in…The Freedom Chronicles!",
+      "developer": "MachineGames",
+      "removed": false,
+      "addedDate": 1797504345476,
+      "aliasIds": [
+        "BRTZ2V76K66M",
+        "9NQT9MRSFSZ5"
       ]
     },
     {
