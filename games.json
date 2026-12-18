@@ -1,8 +1,8 @@
 {
-  "updatedAt": 1797504345492,
-  "updatedDate": "2026-12-17T10:45:45.492Z",
-  "count": 706,
-  "totalCount": 752,
+  "updatedAt": 1797589188287,
+  "updatedDate": "2026-12-18T10:19:48.287Z",
+  "count": 707,
+  "totalCount": 753,
   "removedCount": 46,
   "games": [
     {
@@ -267,7 +267,7 @@
         "pc"
       ],
       "ea": false,
-      "release": 253370592000000,
+      "release": 1789516800000,
       "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. On the vast continent of Idyll, you'll encounter countless unique creatures known as Aniimo. Twine with them and experience the bea",
       "developer": "Pawprint Studio",
       "removed": false,
@@ -8298,6 +8298,21 @@
       "developer": "Bethesda Game Studios",
       "removed": false,
       "addedDate": 1791457712876
+    },
+    {
+      "id": "9N77PDNB7CWZ",
+      "title": "Starfield: Shattered Space",
+      "image": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "ea": false,
+      "release": 1727708400000,
+      "description": "Shattered Space is a new story expansion for Starfield, Bethesda Game Studios’ epic role-playing game and first new universe in more than twenty-five years. A mysterious power stirs in the city of Dazra on House Va’Ruun’s hidden homeworld. Investigate a frightening cosmic threat, explore a new planet, and find unique weapons, spacesuits, and gear in this all-new adventure.  ",
+      "developer": "Bethesda Game Studios",
+      "removed": false,
+      "addedDate": 1797589188269
     },
     {
       "id": "BT3KQ8HLLZ6K",
